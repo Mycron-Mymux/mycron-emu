@@ -79,11 +79,22 @@ other to the terminal program.
 
 ### A serial communication program
 
-I'm just using minicom, but other programs should work.
-Examples with minicom and tio:
+The emulator has no built-in terminal emulation.
+Some options to provide a terminal include:
+- minicom
+- tio
+- [ndterm/ndtermx](https://github.com/RetroCoreLabs/ndtermx)
+
+Example usage:
 
 - `minicom -D /dev/pts/<xxx> -b 9600`
 - `tio -b 9600 /dev/pts/<xxx>`
+- `ndtermx --serial /dev/pts/<xxx>`
+
+I have just started playing around with ndterm, but it may be the
+best option for getting the correct feel and interpretation of
+keys and terminal control codes. The GUI version (ndtermx) can
+optionally show a TDV2200 keyboard that can be used for special keys.
 
 If you want a nice and cozy feeling while playing with the emulator,
 it may be an idea to look into cool-retro-term and run minicom inside
